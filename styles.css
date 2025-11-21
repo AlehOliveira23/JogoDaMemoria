@@ -1,0 +1,53 @@
+/* styles.css */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1a1a1a, #333);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: #fff;
+}
+
+.game-container {
+  text-align: center;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-gap: 12px;
+  margin: 20px auto;
+  justify-content: center;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  background-color: #ececec;
+  border: 2px solid #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  cursor: pointer;
+  border-radius: 10px;
+  user-select: none;
+  transition: transform .15s, background-color .15s;
+}
+
+/* carta virada */
+.card.flipped {
+  background-color: #ffffff;
+  border-color: #999;
+  transform: rotateY(0);
+}
+
+/* carta acertada */
+.card.matched {
+  background-color: #8BC34A;
+  border-color: #5a8d30;
+  cursor: default;
+  pointer-events: none;
+}
